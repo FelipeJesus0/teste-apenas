@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Pra você ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #ff4d6d, #ff99ac);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        color: white;
+    }
+
+    .container {
+        margin-top: 80px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 50px;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    h2 {
+        margin-top: -10px;
+        font-weight: normal;
+        animation: fadeIn 3s ease-in-out;
+    }
+
+    p {
+        max-width: 600px;
+        margin: 20px auto;
+        font-size: 18px;
+        line-height: 1.5;
+        animation: fadeIn 4s ease-in-out;
+    }
+
+    img {
+        width: 300px;
+        border-radius: 15px;
+        margin-top: 20px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        animation: fadeIn 5s ease-in-out;
+    }
+
+    button {
+        margin-top: 30px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 20px;
+        background: white;
+        color: #ff4d6d;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ff4d6d;
+        color: white;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Stephanie ❤️</h1>
+    <h2>Eu te amo mais do que você imagina...</h2>
+
+    <p>
+        Amor, desde que você entrou na minha vida, tudo ficou mais leve,
+        mais bonito e mais cheio de sentido. Seu sorriso, seu jeito,
+        tudo em você me faz bem de um jeito que eu nem sei explicar.
+    </p>
+
+    <img src="imagem.jpg" alt="foto">
+
+    <br>
+
+    <button onclick="mostrarMensagem()">Clica aqui 💌</button>
+</div>
+
+<script>
+function mostrarMensagem() {
+    alert("Eu te amo muito ❤️ Nunca esquece disso!");
+}
+</script>
+
+</body>
+</html>
